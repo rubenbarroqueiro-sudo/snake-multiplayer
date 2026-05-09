@@ -1,0 +1,24 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+#gameContainer {
+    display: flex;
+    gap: 20px;
+}
+
+#gameCanvas {
+    border: 2px solid #fff;
+}
+
+#scoreboard {
+    color: #fff;
+    min-width: 200px;
+}
